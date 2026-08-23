@@ -144,6 +144,54 @@ Similarity Score
                                    │
                                    ▼
                               USER RESULT
-   │
+   ## End-to-End Data Flow
+   Resume Upload
+      │
+      ▼
+Resume Parsing
+      │
+      ▼
+Candidate Profile
+      │
+      ├─────────────────────────┐
+      │                         │
+      ▼                         ▼
+Skill Extraction          Resume Embedding
+      │                         │
+      └────────────┬────────────┘
+                   │
+                   ▼
+             Feature Store
+                   ▲
+                   │
+      ┌────────────┴────────────┐
+      │                         │
+      ▼                         ▼
+Job Analysis              Job Embedding
+      │                         │
+      ▼                         │
+Job Requirements                │
+      │                         │
+      └────────────┬────────────┘
+                   │
+                   ▼
+           Feature Engineering
+                   │
+                   ▼
+              XGBoost Model
+                   │
+                   ▼
+            Match Prediction
+                   │
+          ┌────────┴────────┐
+          ▼                 ▼
+        SHAP             Skill Gap
+          │                 │
+          └────────┬────────┘
+                   ▼
+        Recommendation Engine
+                   │
+                   ▼
+             Final Dashboard
    ▼
 Match Percentage
