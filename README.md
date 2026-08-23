@@ -144,6 +144,110 @@ Similarity Score
                                    │
                                    ▼
                               USER RESULT
+  
+   ## Machine Learning Architecture
+
+
+                     ┌──────────────────┐
+                  │      RESUME      │
+                  │                  │
+                  │ PDF / DOCX / TXT │
+                  └────────┬─────────┘
+                           │
+                           ▼
+                  ┌──────────────────┐
+                  │  Resume Parser   │
+                  │                  │
+                  │ Text Extraction  │
+                  │ Section Detection│
+                  │ Entity Extraction│
+                  └────────┬─────────┘
+                           │
+                           ▼
+                  ┌──────────────────┐
+                  │ Candidate Profile│
+                  │                  │
+                  │ Skills           │
+                  │ Experience       │
+                  │ Education        │
+                  │ Projects         │
+                  └────────┬─────────┘
+                           │
+                           │
+                           │
+                  ┌────────▼─────────┐
+                  │ Job Description  │
+                  │                  │
+                  │ Requirements     │
+                  │ Skills           │
+                  │ Experience       │
+                  │ Responsibilities │
+                  └────────┬─────────┘
+                           │
+                           ▼
+                  ┌──────────────────┐
+                  │   Job Analyzer   │
+                  │                  │
+                  │ Skill Extraction │
+                  │ Keyword Extraction│
+                  │ Requirement Parse│
+                  └────────┬─────────┘
+                           │
+                           ▼
+              ┌──────────────────────────┐
+              │    Embedding Engine      │
+              │                          │
+              │ Sentence Transformers    │
+              │                          │
+              │ Resume Embedding         │
+              │ Job Embedding            │
+              └────────────┬─────────────┘
+                           │
+                           ▼
+              ┌──────────────────────────┐
+              │   Feature Engineering    │
+              │                          │
+              │ Skill Match              │
+              │ Required Skill Coverage  │
+              │ Preferred Skill Coverage │
+              │ Semantic Similarity      │
+              │ Experience Match         │
+              │ Education Match          │
+              │ Keyword Coverage         │
+              │ Project Similarity       │
+              │ Missing Critical Skills  │
+              └────────────┬─────────────┘
+                           │
+                           ▼
+                    ┌─────────────┐
+                    │   XGBoost   │
+                    │             │
+                    │ ML Predictor│
+                    └──────┬──────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Match Prediction│
+                  │                 │
+                  │ Compatibility   │
+                  └────────┬────────┘
+                           │
+                 ┌─────────┴─────────┐
+                 ▼                   ▼
+          ┌─────────────┐      ┌─────────────┐
+          │    SHAP     │      │  Skill Gap  │
+          │ Explanation │      │   Analysis  │
+          └──────┬──────┘      └──────┬──────┘
+                 │                    │
+                 └─────────┬──────────┘
+                           ▼
+                 ┌─────────────────────┐
+                 │ Recommendation      │
+                 │ Engine              │
+                 └─────────────────────┘
+   
+   
+   
    ## End-to-End Data Flow
 
    ```text
