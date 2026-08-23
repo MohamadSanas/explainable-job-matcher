@@ -1,0 +1,1 @@
+﻿# Loguru logger configuration

@@ -1,0 +1,1 @@
+﻿# Match result Pydantic schemas
