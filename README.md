@@ -145,6 +145,8 @@ Similarity Score
                                    ▼
                               USER RESULT
    ## End-to-End Data Flow
+
+   ```text
    Resume Upload
       │
       ▼
