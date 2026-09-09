@@ -96,7 +96,7 @@ Similarity Score
               ▼                     ▼                     ▼
        ┌───────────────┐    ┌────────────────┐    ┌───────────────┐
        │  PostgreSQL   │    │  ML Pipeline   │    │ LLM Service   │
-       │               │    │                │    │   (Optional)  │
+       │               │    │                │    │               │
        │ • Users       │    │ • NLP          │    │               │
        │ • Resumes     │    │ • Embeddings   │    │ • Suggestions │
        │ • Jobs        │    │ • Features     │    │ • Guidance    │
